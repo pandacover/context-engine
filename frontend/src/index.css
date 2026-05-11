@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "SF Pro Display", "Geist Sans", "Switzer", ui-sans-serif, system-ui, sans-serif;
+  color: #2f3437;
+  background: #f7f6f3;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f7f6f3;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100dvh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.font-serif {
+  font-family: "Lyon Text", "Newsreader", "Instrument Serif", Georgia, serif;
+}
+
+.font-mono {
+  font-family: "Geist Mono", "SF Mono", "JetBrains Mono", ui-monospace, monospace;
+}
